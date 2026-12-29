@@ -1,0 +1,16 @@
+name: Interpolation or layout discrepancy
+description: Report reproducible symbolic polynomial behavior
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: nodes
+    attributes:
+      label: Symbolic node values, probe index and draft/applied state
+    validations:
+      required: true
+  - type: textarea
+    id: values
+    attributes:
+      label: Expected and observed rational values, browser and viewport
+    validations:
+      required: true
