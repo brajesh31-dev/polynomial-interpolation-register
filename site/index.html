@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Polynomial Interpolation Register — exact three-node quadratic</title>
+<meta name="description" content="Explore exact rational interpolation through three fixed symbolic polynomial nodes.">
+<link rel="canonical" href="https://brajesh31-dev.github.io/polynomial-interpolation-register/">
+<link rel="stylesheet" href="./style.css"><link rel="icon" href="./art/register.svg"></head>
+<body><a class="skip" href="#bench">Skip to interpolation bench</a>
+<header><span>POLYNOMIAL / INTERPOLATION REGISTER</span><span>CURVE STUDIES · PLATE 03</span></header>
+<main><section class="intro"><div><p class="label">THREE DECLARED NODES / ONE POLYNOMIAL</p>
+<h1>Fix the points.<br>Reveal the curve.</h1>
+<p>Choose symbolic integer values at x = −1, 0 and 1. Derive the unique polynomial of degree at most two through the three nodes and evaluate it at a half-integer probe exactly. This is algebra, not forecasting or fitting observations.</p></div>
+<img src="./art/register.svg" alt="Original three-node curve construction illustration" width="180" height="120"></section>
+<div class="bench" id="bench"><section class="plate"><p class="label">APPLIED / INTERPOLATING POLYNOMIAL</p>
+<div class="plots"><figure><figcaption>Applied curve and probe</figcaption><svg id="graph" viewBox="0 0 300 220" role="img" aria-label="Applied exact quadratic curve"></svg></figure>
+<figure><figcaption>Draft curve and probe</figcaption><svg id="draft-graph" viewBox="0 0 300 220" role="img" aria-label="Draft exact quadratic curve"></svg></figure></div>
+<p id="applied-receipt" class="receipt"></p><p id="coef-receipt"></p><p id="draft-receipt" class="receipt draft"></p>
+<p class="label">APPLIED / EXACT NODE CHECK</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Scrollable node table">
+<table><caption>Declared values and exact polynomial evaluation</caption>
+<thead><tr><th scope="col">x</th><th scope="col">Declared y</th><th scope="col">Polynomial y</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p>The two diagrams share the same coordinate scale. The three declared nodes are marked separately from the square half-step probe. The solid curve is the actual degree-at-most-two polynomial on the displayed interval.</p></section>
+<aside><p class="label">INTERPOLATION CONTROL / DRAFT</p>
+<label for="left">y at x = −1</label><input id="left" type="number" min="-3" max="3" step="1" value="1">
+<label for="middle">y at x = 0</label><input id="middle" type="number" min="-3" max="3" step="1" value="0">
+<label for="right">y at x = 1</label><input id="right" type="number" min="-3" max="3" step="1" value="1">
+<label for="q">Probe index q (x=q/2) <output id="probe-x">3/2</output></label><input id="q" type="range" min="-4" max="4" step="1" value="3">
+<div class="actions"><button id="apply">Apply</button><button id="undo">Undo</button><button id="reset">Reset</button></div>
+<p id="status" role="status"></p><p>History: <span id="history">0</span></p>
+<h2>Study nodes</h2><div class="presets" id="presets"></div>
+<p>Node values are integers −3 through3. The probe moves from −2 to2 in half steps. Rational coefficients and values are reduced exactly; invalid drafts cannot apply.</p>
+</aside></div>
+<section class="notes"><h2>Read the polynomial</h2><p>Reference: <a href="https://dlmf.nist.gov/3.3">NIST DLMF interpolation</a>. Three distinct nodes determine exactly one polynomial of degree at most two. The register uses their symmetric positions to derive doubled integer coefficients; no regression or prediction model is involved.</p></section>
+</main><footer>Independent algebra education · declared symbolic points · no stored data</footer><script type="module" src="./app.mjs"></script></body></html>
