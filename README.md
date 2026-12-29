@@ -39,9 +39,13 @@ flowchart TD
 ```
 
 ## Run and verify
-Serve static site directory over HTTP; runtime has no dependencies. Node24 npm test checks all343 node triples ×9 half-step probes (3087 configurations), direct Lagrange numerator cross-check, reduced rational form, exact node reproduction, curve geometry at five sample positions, bounds and history. Hosted browser verifies actual SVG path/marker, rational coefficients and probe receipts, native slider/keyboard/touch, draft isolation, invalid input, constant/zero cases, reset and narrow viewport. These are intended gates until actual hosted evidence.
+Serve static site directory over HTTP; runtime has no dependencies. Node24 npm test checks all343 node triples ×9 half-step probes (3087 configurations), direct Lagrange numerator cross-check, reduced rational form, exact node reproduction, curve geometry at five sample positions, bounds and history. Hosted browser verifies actual SVG path/marker, rational coefficients and probe receipts, native slider/keyboard/touch, draft isolation, invalid input, constant/zero cases, reset and narrow viewport. The initial hosted results are recorded below.
 
 ## Sources and limits
 Official NIST [DLMF §3.3 Interpolation](https://dlmf.nist.gov/3.3) provides the factual existence and uniqueness of a polynomial through distinct nodes and Lagrange interpolation context. No copied diagrams, examples, tables, source or prose. The symbolic values, graphic design, code and artwork are original. NASA Space Apps Create Your Own Challenge is broad independent educational inspiration only, not official participation or affiliation. No actual observations, statistical fitting, forecasting, engineering, real decision support, personal data, storage, external runtime or audio.
 
 See [security](SECURITY.md), [contribution](CONTRIBUTING.md), [support](SUPPORT.md) and [notice](NOTICE.md). Public source availability does not grant a distribution license.
+
+## Verified deployment — 29 December 2026
+
+Exact source commit `27b22f00daa7244ac34fead2f28cdbad6e19ee32` passed [Pages verification and deployment](https://github.com/brajesh31-dev/polynomial-interpolation-register/actions/runs/52532270305) and [CodeQL](https://github.com/brajesh31-dev/polynomial-interpolation-register/actions/runs/52532270393). A separate Newton finite-difference oracle verified 3,087 states and 27,783 Bézier positions with 67,914 comparisons. Actual live Square gave a=1, b=0, c=0 and f(3/2)=9/4, path M 30 94 Q 150 126 270 94. The half-coefficient preset drafted a=1/2, b=3/2, c=1 and f(3/2)=35/8 while the applied curve stayed unchanged; Apply updated the path and node table, and Undo restored Square. Linear, constant, zero, invalid draft, native slider End and Reset behaved as documented. See [testing evidence](docs/TESTING.md).
