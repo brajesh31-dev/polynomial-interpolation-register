@@ -1,0 +1,3 @@
+# Accessibility
+
+Native numeric inputs and range slider support keyboard and touch. Visible node labels, probe rational x, applied and draft coefficient/value receipts, and invalid status provide exact state. The semantic node table has caption and column headers, with local keyboard-focusable scroll. SVG curve and markers are supplemental to exact text; each diagram has accessible image role and distinct caption, fixed coordinate scale. No animation, flashing, remote fonts or audio. Hosted tests cover representative viewports and reduced-motion settings, not formal accessibility certification.
